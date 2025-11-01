@@ -20,7 +20,7 @@ A portfolio-ready analytics project that applies **AHP + TOPSIS** to select the 
 
 ---
 
-## 🔢 Decision Criteria (example)
+## Decision Criteria (example)
 - **Technological**: Recycling rate, compatibility, scalability, innovation/adaptability
 - **Economic**: CapEx, OpEx, ROI, market dynamics, subsidies/grants
 - **Environmental**: Carbon footprint, residuals, energy efficiency, water use, circularity potential
@@ -28,21 +28,6 @@ A portfolio-ready analytics project that applies **AHP + TOPSIS** to select the 
 - **Stakeholder/Market**: Public perception, market demand, partnerships, supply chain fit
 
 > The exact weights come from AHP pairwise comparisons; CR < 0.1 indicates acceptable consistency.
-
----
-
-## 🚀 Quickstart (optional Python workflow)
-```bash
-# 1) Create environment
-python -m venv .venv
-source .venv/bin/activate  # (Windows: .venv\Scripts\activate)
-
-# 2) Install deps
-pip install numpy pandas matplotlib jupyter
-
-# 3) Start notebook
-jupyter notebook notebooks/01_ahp_topsis_walkthrough.ipynb
-```
 
 ### Minimal example: run TOPSIS once weights exist
 ```python
